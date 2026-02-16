@@ -54,6 +54,7 @@ public class Main {
         }
         catch (SQLException e){
                 System.out.println(e.getMessage());
+                System.out.println("error");
         }catch (InterruptedException e) {
             throw new RuntimeException(e);
         }
